@@ -35,6 +35,7 @@ Verify these settings. If you have multiple flash drives plugged in, writing to 
 
 #### 6. Click `Start` and `Confirm`
 
+![Confirm Rufus](https://github.com/jennydaman/twlinux/blob/master/wiki_assets/create_usb_w_rufus/5-confirm.png)
 ![Rufus writing](https://github.com/jennydaman/twlinux/blob/master/wiki_assets/create_usb_w_rufus/6-writing.png)
 
 #### 7. Depending on your specs, this could take a long time. For me, burning the Ubuntu 17.04 ISO (1.6 GB) took less than three minutes. 
