@@ -48,3 +48,5 @@ Verify these settings. If you have multiple flash drives plugged in, writing to 
 ### Usually unimportant warnings you can most likely ignore
 
 Most other online guides will urge you to verify download integrity with a checksum, though this is most largely unnecessary if you have a stable and secure internet connection. Rufus 2.17 method only works with images that have a bootloader; most popular distros are fine. 
+
+You can use any kind of disk, like a CD, though it's not recommended. Once you burn a CD you can't reuse it. 
