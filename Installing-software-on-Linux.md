@@ -1,6 +1,13 @@
 This page covers software installation on Ubuntu based systems and also Solus. 
 
+# Background
+
+Like the Apple App Store, precompiled binaries are stored in your distro's software repositories ready for you to download and install. These "packages" are stable and secure. A CLI-based tool (apt/apt-get, eopkg) is used to interact with software repositories. If the package is not found in the official repositories, you may add third party repositories to your package manager, or you can compile the software from source. 
+
 # `apt` provides a high-level front-end to the Debian package manager. 
+
+All Debian based distros, such as Ubuntu (and all Ubuntu based distros) use `dpkg` and `apt`. 
+
 - `apt update` downloads all packages' information. 
 - `apt upgrade [pkg]` upgrades the specified package, or upgrades every installed out-of-date package.
 - `apt install PKG` installs the package listed. (accepts multiple parameters, must be ran as root)
@@ -9,6 +16,28 @@ This page covers software installation on Ubuntu based systems and also Solus.
 - `apt autoremove` removes all orphaned packages (unused dependencies). (must be ran as root)
 - `apt search KEYWORD` searches the repository for `KEYWORD`.
 
+If the package is not in the official repos, 
+
+- `dpkg -i PACKAGE.deb` installs a local package.
+- `sudo add-apt-repository ppa:NAME/REPO && sudo apt-get update` adds and configures third party repos to the package manager.  
+ 
+`aptitude` is an advanced alternative to `apt`.
+
+# Installing software on Solus 3
+
+*Note that Solus has a smaller official software repository than Ubuntu.*
+
+Use the Software Center (`solus-sc`).
+
+Or, use `eopkg`, the CLI tool. The syntax is very similar to `apt`:
+
+(ll) represents an abbreviation for the subcommand. The option `[-y]` assumes yes to all questions (confirmations). 
+
+- `sudo eopkg install (it) PKG`
+- `sudo eopkg remove (rm) PKG`
+- `sudo eopkg update-repo (ur)`
+- `sudo eopkg upgrade (up) [PKG]`
+- `sudo eopkg remove (rm) [--purge] PKG`
 
 # Compiling software from source
 
@@ -16,7 +45,7 @@ Rarely, you will need to use software not found in your distro's official softwa
 
 On Ubuntu: `sudo apt install build-essential`
 
-On Solus:
+On Solus: `sudo eopkg it -c system.devel`
 
 The `README` or `INSTALLATION` file will likely provide information on dependencies and how to compile the software. It ususally follows this process: 
 
