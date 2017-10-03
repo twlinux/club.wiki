@@ -32,7 +32,21 @@ The basic command syntax looks like this:
     - `apt autoremove` removes all orphaned packages (unused dependencies). (must be ran as root)
     - `apt search KEYWORD` searches the repository for `KEYWORD`.
 
+# GNU coreutils and scripting
+- `alias SHORTCUT=LONG_COMMAND` defines SHORTCUT to automatically execute LONG_COMMAND. 
+- `grep REGEX` filters the input stream based on a [regular expression](https://www.gnu.org/software/findutils/manual/html_node/find_html/grep-regular-expression-syntax.html). 
+    - `fgrep` or `grep -F` forces literal evaluation of string. 
+    - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
 
+# UNIX System administration
+- `nano [file]` opens an easy-to-use text-based text editor.
+- `vim [file]` opens an advanced text-based text editor.
+- `systemctl enable|disable [--now] SERVICE` will configure a daemon to start on boot. 
+- `hostnamectl set-hostname HOSTNAME` sets the machine's [hostname](https://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_hostnames).
+- `ln -s TARGET LINKNAME` creates a symbolic link.
+- `sudo -s` enters `$SHELL` as the root user.
+- `sudo visudo` configures sudoers rules. 
+- `sudoedit FILE` edits a file as the root user. 
 
 # OH NO
 `CTRL-C` ususally cancels the foreground command by sending `SIGINT` or a `KeyboardInterrupt`.
