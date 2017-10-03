@@ -4,16 +4,20 @@ This page covers software installation on Ubuntu based systems and also Solus.
 
 Like the Apple App Store, precompiled binaries are stored in your distro's software repositories ready for you to download and install. These "packages" are stable and secure. A CLI-based tool (apt/apt-get, eopkg) is used to interact with software repositories. If the package is not found in the official repositories, you may add third party repositories to your package manager, or you can compile the software from source. 
 
+### Tips
+
+The option `[-y]` assumes yes to all questions (confirmations). Every package manager subcommand listed below besides `search` requires root privileges. 
+
 # `apt` provides a high-level front-end to the Debian package manager. 
 
 All Debian based distros, such as Ubuntu (and all Ubuntu based distros) use `dpkg` and `apt`. 
 
-- `apt update` downloads all packages' information. 
-- `apt upgrade [pkg]` upgrades the specified package, or upgrades every installed out-of-date package.
-- `apt install PKG` installs the package listed. (accepts multiple parameters, must be ran as root)
-- `apt remove [--purge] PKG` uninstalls the package. (must be ran as root)
+- `apt install PKG` installs the package listed. (accepts multiple parameters)
+- `apt remove [--purge] PKG` uninstalls the package. (accepts multiple parameters)
     - `--purge`, all (modified) configuration and data files are deleted as well.
-- `apt autoremove` removes all orphaned packages (unused dependencies). (must be ran as root)
+- `apt update` downloads all packages' information. 
+- `apt upgrade [pkg]` upgrades the specified package, or upgrades every installed out-of-date package. (accepts multiple parameters)
+- `apt autoremove` removes all orphaned packages (unused dependencies).
 - `apt search KEYWORD` searches the repository for `KEYWORD`.
 
 If the package is not in the official repos, 
@@ -29,15 +33,13 @@ If the package is not in the official repos,
 
 Use the Software Center (`solus-sc`).
 
-Or, use `eopkg`, the CLI tool. The syntax is very similar to `apt`:
+Or, use `eopkg`, the CLI tool. The syntax is very similar to `apt`. `(ll)` represents an abbreviation for the subcommand.
 
-(ll) represents an abbreviation for the subcommand. The option `[-y]` assumes yes to all questions (confirmations). 
-
-- `sudo eopkg install (it) PKG`
-- `sudo eopkg remove (rm) PKG`
+- `sudo eopkg install (it) PKG` (accepts multiple parameters)
+- `sudo eopkg remove (rm) [--purge] PKG` (accepts multiple parameters)
 - `sudo eopkg update-repo (ur)`
-- `sudo eopkg upgrade (up) [PKG]`
-- `sudo eopkg remove (rm) [--purge] PKG`
+- `sudo eopkg upgrade (up) [PKG]` (accepts multiple parameters)
+- `sudo eopkg search (sr) KEYWORD`
 
 # Compiling software from source
 
