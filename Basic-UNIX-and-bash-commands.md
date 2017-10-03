@@ -30,7 +30,7 @@ The basic command syntax looks like this:
     - `fgrep` or `grep -F` forces literal evaluation of string. 
     - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
 
-### Shell features, pipes and logic
+### bash features, pipes and logic
 
 Note: an **exit status** of 0 indicates success or normal execution. 
 
