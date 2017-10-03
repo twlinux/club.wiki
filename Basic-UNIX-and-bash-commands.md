@@ -23,14 +23,6 @@ The basic command syntax looks like this:
     - `cat > FILE` will write the standard input stream out to `FILE`. End this command by pressing CTRL-D.
 - `man COMMAND` shows the manual page for `COMMAND`.
 - `sudo COMMAND` runs `COMMAND` with superuser (root) privileges. 
-- `apt` provides a high-level front-end to the Debian package manager. 
-    - `apt update` downloads all packages' information. 
-    - `apt upgrade [pkg]` upgrades the specified package, or upgrades every installed out-of-date package.
-    - `apt install PKG` installs the package listed. (accepts multiple parameters, must be ran as root)
-    - `apt remove [--purge] PKG` uninstalls the package. (must be ran as root)
-        - `--purge`, all (modified) configuration and data files are deleted as well.
-    - `apt autoremove` removes all orphaned packages (unused dependencies). (must be ran as root)
-    - `apt search KEYWORD` searches the repository for `KEYWORD`.
 
 # GNU coreutils and scripting
 - `alias SHORTCUT=LONG_COMMAND` defines SHORTCUT to automatically execute LONG_COMMAND. 
@@ -50,3 +42,13 @@ The basic command syntax looks like this:
 
 # OH NO
 `CTRL-C` ususally cancels the foreground command by sending `SIGINT` or a `KeyboardInterrupt`.
+
+If you have zombie processes or frozen applications, simply find them and shut them down through the task manager (gnome-system-monitor). Or, 
+
+- `ps` displays information about the current process (probably the shell) and its child processes (background processes executed by the shell).
+    - `ps -g` displays information about all running groups of commands. 
+    - `ps 
+- `pidof PROGRAM` reports the `pid` of that program.
+- `kill -kill PID` or `kill -9 PID` sends `SIGKILL` (which cannot be caught or ignored), terminating the process.
+- `killall PROGRAM` ends processes by name. 
+- `top` or `htop` are high-level text-mode task managers. 
