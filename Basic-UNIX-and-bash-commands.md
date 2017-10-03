@@ -30,11 +30,25 @@ The basic command syntax looks like this:
     - `fgrep` or `grep -F` forces literal evaluation of string. 
     - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
 
+### Shell features, pipes and logic
+
+Note: an **exit status** of 0 indicates success or normal execution. 
+
+- `command1 &` runs `command1` in the background.
+- `jobs` lists the current jobs in the environment. 
+- CTRL-Z sleeps a command with `SIGSTOP`.
+- `bg [job_id]` sends a job to the background.
+- `fg [job_id]` gives a job foreground control (input stream)
+- `command1 && command2`: `command2` runs if `command1` succeeds.
+- `command1 || command2`: `command2` runs if `command1` fails.
+- `command1 | command2`: output from `command1` is piped to the input stream of `command2`.
+- `command1 > FILE`: the output from `command1` is written to `FILE`.
+- `command1 < FILE`: the content of `FILE` is used as input for `command1`.
+
 # UNIX System administration
 - `nano [file]` opens an easy-to-use text-based text editor.
 - `vim [file]` opens an advanced text-based text editor.
 - `systemctl enable|disable [--now] SERVICE` will configure a daemon to start on boot. 
-- `hostnamectl set-hostname HOSTNAME` sets the machine's [hostname](https://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_hostnames).
 - `ln -s TARGET LINKNAME` creates a symbolic link.
 - `sudo -s` enters `$SHELL` as the root user.
 - `sudo visudo` configures sudoers rules. 
