@@ -1,4 +1,4 @@
-This page covers software installation on Ubuntu based systems and also Solus. 
+This page covers software installation on Ubuntu based systems and Solus. 
 
 # Background
 
