@@ -43,6 +43,7 @@ Note: an **exit status** of 0 indicates success or normal execution.
 - `command1 || command2`: `command2` runs if `command1` fails.
 - `command1 | command2`: output from `command1` is piped to the input stream of `command2`.
 - `command1 > FILE`: the output from `command1` is written to `FILE`.
+- `command1 >> FILE`: the output from `command1` is appended to the end of `FILE`.
 - `command1 < FILE`: the content of `FILE` is used as input for `command1`.
 
 # UNIX System administration
