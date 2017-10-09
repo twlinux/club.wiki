@@ -52,8 +52,9 @@ Note: an **exit status** of 0 indicates success or normal execution.
 - `systemctl enable|disable [--now] SERVICE` will configure a daemon to start on boot. 
 - `ln -s TARGET LINKNAME` creates a symbolic link.
 - `sudo -s` enters `$SHELL` as the root user.
-- `sudo visudo` configures sudoers rules. 
-- `sudoedit FILE` edits a file as the root user. 
+- `sudoedit FILE` edits a file as the root user. (`$SUDO_EDITOR` must be set, recommend `rvim`)
+- `dmesg [-H]` print the kernel ring buffer (debug messages produced by the kernel) 
+- `journalctl -b [-r]` shows systemd log entries from the current boot.
 
 # OH NO
 `CTRL-C` ususally cancels the foreground command by sending `SIGINT` or a `KeyboardInterrupt`.
