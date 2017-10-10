@@ -30,21 +30,14 @@ The basic command syntax looks like this:
     - `fgrep` or `grep -F` forces literal evaluation of string. 
     - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
 
-### bash features, pipes and logic
-
-Note: an **exit status** of 0 indicates success or normal execution. 
+### bash shell
 
 - `command1 &` runs `command1` in the background.
 - `jobs` lists the current jobs in the environment. 
 - CTRL-Z sleeps a command with `SIGSTOP`.
 - `bg [job_id]` sends a job to the background.
 - `fg [job_id]` gives a job foreground control (input stream)
-- `command1 && command2`: `command2` runs if `command1` succeeds.
-- `command1 || command2`: `command2` runs if `command1` fails.
-- `command1 | command2`: output from `command1` is piped to the input stream of `command2`.
-- `command1 > FILE`: the output from `command1` is written to `FILE`.
-- `command1 >> FILE`: the output from `command1` is appended to the end of `FILE`.
-- `command1 < FILE`: the content of `FILE` is used as input for `command1`.
+
 
 # UNIX System administration
 - `nano [file]` opens an easy-to-use text-based text editor.
