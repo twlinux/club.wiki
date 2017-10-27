@@ -26,7 +26,7 @@ arpspoof server.ip client.ip
 
 Optionally, append ` & > /dev/null` to run the jobs in the background and suppress output. 
 
-## Step 3. Objective
+## Step 3. packet sniffing
 
 - **dsniff**: high level password sniffing
 
