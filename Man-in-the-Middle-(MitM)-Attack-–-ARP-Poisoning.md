@@ -33,14 +33,17 @@ Optionally, append ` & > /dev/null` to run the jobs in the background and suppre
 
 ## Step 3. Packet sniffing
 
+Choose a network analysis utility.
+
 - **dsniff**: high level password sniffing
 
 From Wikipedia: 
 
 > [dsniff] handles FTP, Telnet, SMTP, HTTP, POP, poppass, NNTP, IMAP, SNMP, LDAP, Rlogin, RIP, OSPF, PPTP MS-CHAP, NFS, VRRP, YP/NIS, SOCKS, X11, CVS, IRC, AIM, ICQ, Napster, PostgreSQL, Meeting Maker, Citrix ICA, Symantec pc Anywhere, NAI Sniffer, Microsoft SMB, Oracle SQL*Net, Sybase[,] and Microsoft SQL protocols.
 
-- [**sslstrip**](https://tools.kali.org/information-gathering/sslstrip)
+- [**sslstrip**](https://tools.kali.org/information-gathering/sslstrip): could be used to steal website passwords over TLS connections. Fails against HSTS.
 - **tcpdump**: low level network logging
+- [**wireshark**](https://www.wireshark.org/): easy to use cross-platform GUI.
 
 1. Wait for network activity
 2. passwords are stolen.
