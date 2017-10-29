@@ -46,7 +46,7 @@ From Wikipedia:
 - [**wireshark**](https://www.wireshark.org/): easy to use cross-platform GUI.
 
 1. Wait for network activity
-2. passwords are stolen.
+2. passwords are stolen
 3. ????
 4. Profit.
 
