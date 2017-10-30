@@ -46,6 +46,7 @@ Ubuntu: `sudo apt install telnetd`
 
 > Telnet traffic is easily sniffed for passwords and connections should never be made over any untrusted network [...] For a secure alternative see [SSH](https://wiki.archlinux.org/index.php/Secure_Shell).
 
+https://help.ubuntu.com/community/SSH
 
 *****
 
