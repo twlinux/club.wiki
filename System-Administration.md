@@ -29,7 +29,7 @@ Optionally, populate the home directory after logging in with `xdg-user-dirs-upd
 
 https://help.ubuntu.com/community/Sudoers
 
-```
+```sh
 # let normal user "jenni" use `apt` (on ALL hosts)
 jenni  ALL= /usr/bin/apt
 ```
