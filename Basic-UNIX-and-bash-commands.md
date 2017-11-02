@@ -1,3 +1,4 @@
+
 `CAPITAL LETTERS` describe a required argument. 
 
 [square brackets] indicate optional parameters, flags, or options. 
@@ -56,7 +57,6 @@ If you have zombie processes or frozen applications, simply find them and shut t
 
 - `ps` displays information about the current process (probably the shell) and its child processes (background processes executed by the shell).
     - `ps -g` displays information about all running groups of commands. 
-    - `ps 
 - `pidof PROGRAM` reports the `pid` of that program.
 - `kill -kill PID` or `kill -9 PID` sends `SIGKILL` (which cannot be caught or ignored), terminating the process.
 - `killall PROGRAM` ends processes by name. 
