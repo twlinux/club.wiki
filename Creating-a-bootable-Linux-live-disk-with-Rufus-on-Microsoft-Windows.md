@@ -1,10 +1,20 @@
 ## Background
 
-A Linux Live installation media is any external disk that can be booted into to run a user session or install the operating system. 
+A Linux Live installation media is any external disk that can be booted into to run a user session or install the operating system.
 
 ## Preparation
 
 Before following this guide, download your Linux ISO image. Most USB flash drives with more than 2 GB capacity should work. If the flash drive is not empty, back up the files to a safe location as **all content on the flash drive will be overwritten.** You probably don't care about these [warnings](#usually-unimportant-warnings-you-can-most-likely-ignore).
+
+<details><summary><strong>Usually unimportant warnings you can most likely ignore</strong></summary>
+
+Most other online guides will urge you to verify download integrity with a checksum, though this is most largely unnecessary if you have a stable and secure internet connection. Rufus 2.17 method only works with images that have a bootloader; most popular distros are fine. 
+
+You can use any kind of disk, like a CD, though it's not recommended. Once you burn a CD you can't reuse it. 
+
+After flashing your USB with a live image, you must recreate the partition table and make a FAT32 partition to restore its original function as a storage device.
+
+</details>
 
 ## Procedure
 
@@ -46,8 +56,3 @@ Verify these settings. If you have multiple flash drives plugged in, writing to 
 
 ![Eject USB](https://github.com/jennydaman/twlinux/blob/master/wiki_assets/create_usb_w_rufus/8-eject.png)
 
-### Usually unimportant warnings you can most likely ignore
-
-Most other online guides will urge you to verify download integrity with a checksum, though this is most largely unnecessary if you have a stable and secure internet connection. Rufus 2.17 method only works with images that have a bootloader; most popular distros are fine. 
-
-You can use any kind of disk, like a CD, though it's not recommended. Once you burn a CD you can't reuse it. 
