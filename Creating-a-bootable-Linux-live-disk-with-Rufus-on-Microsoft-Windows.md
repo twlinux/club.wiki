@@ -4,7 +4,7 @@ A Linux Live installation media is any external disk that can be booted into to 
 
 ## Preparation
 
-Before following this guide, download your Linux ISO image. Most USB flash drives with more than 2 GB capacity should work. If the flash drive is not empty, back up the files to a safe location as **all content on the flash drive will be overwritten.** You probably don't care about these [warnings](#usually-unimportant-warnings-you-can-most-likely-ignore).
+Before following this guide, download your Linux ISO image. Most USB flash drives with more than 2 GB capacity should work. If the flash drive is not empty, back up the files to a safe location as **all content on the flash drive will be overwritten.**
 
 <details><summary><strong>Usually unimportant warnings you can most likely ignore</strong></summary>
 
