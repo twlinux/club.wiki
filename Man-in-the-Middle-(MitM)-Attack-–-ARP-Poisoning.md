@@ -58,7 +58,7 @@ From Wikipedia:
 
 - [**sslstrip**](https://tools.kali.org/information-gathering/sslstrip): could be used to steal website passwords over TLS connections. Fails against HSTS.
 - **tcpdump**: low level network logging
-- [**wireshark**](https://www.wireshark.org/): easy to use cross-platform GUI.
+- [**wireshark**](https://github.com/jennydaman/twlinux/wiki/Spying-on-HTTP-using-Wireshark): easy to use cross-platform GUI.
 
 ### Next steps
 
