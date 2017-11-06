@@ -22,4 +22,4 @@ Wait for your victim to generate network activity.
 
 ![screenshot](https://raw.githubusercontent.com/jennydaman/twlinux/master/wiki_assets/wireshark/ws3.png)
 
-It seems that our victim was trying to access http://woottonaoit.org over an unencrypted connection. Maybe we should talk to our school administrators about [LetsEncrypt](https://letsencrypt.org/).
+It seems that our victim was trying to access http://woottonaoit.org over an unencrypted connection. Maybe we should talk to our school administrators about [Let's Encrypt](https://letsencrypt.org/).
