@@ -3,7 +3,7 @@ This guide is a basic walk-through on how to perform an ARP poisoning attack aga
 ### Kill Chain
 
 1. Reconnaissance (plan): determine IPv4 addresses
-2. Attack: **main in the middle (MitM)**
+2. Attack: **man in the middle (MitM)**
 3. Compromise: [network analysis utility](#step-3-packet-sniffing)
 4. Report: avoid untrusted/unencrypted connections.
 <details><summary>Countermeasures</summary>
