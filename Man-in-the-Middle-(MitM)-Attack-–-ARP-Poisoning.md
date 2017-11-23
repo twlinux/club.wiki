@@ -2,7 +2,25 @@ This guide is a basic walk-through on how to perform an ARP poisoning attack aga
 
 ### Kill Chain
 
-1. Reconnaissance (plan): determine IPv4 addresses
+1. Reconnaissance: determine IPv4 addresses
+<details><summary>Techniques</summary>
+
+By the way, this stuff is illegal.
+
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Social_engineering_(security)">Social engineering</a></li>
+<li><a href="https://tools.kali.org/information-gathering/nmap">nmap</a>: <code>nmap -sP $network</code> 
+  <ul>
+  Most often, your target is a class-C network. You should provide a network ID.
+  <li>Scan the entire subnet: <code>$network="192.168.0.0/24"</code> will scan for all online hosts on the range from 192.168.0.0 through 192.168.0.255.</li>
+  <li>Alternatively, narrow your search: <code>$network="192.168.0.1-15"</code> will scan through the specific IP addresses 192.168.0.1 through 192.168.0.15.</li>
+nmap can be used with evasive solutions such as mac address spoofing to avoid intrusion detection systems.
+  </ul>
+</li>
+</ul>
+</details>
+<br />
+
 2. Attack: **man in the middle (MitM)**
 3. Compromise: [network analysis utility](#step-3-packet-sniffing)
 4. Report: avoid untrusted/unencrypted connections.
@@ -71,6 +89,7 @@ From Wikipedia:
 
 Sources
 
+- https://www.linux.com/learn/beginners-guide-nmap
 - http://www.ciscopress.com/articles/article.asp?p=1181682&seqNum=8
 - https://null-byte.wonderhowto.com/how-to/hack-like-pro-conduct-simple-man-middle-attack-0147291/
 - https://su2.info/doc/arpspoof.php
