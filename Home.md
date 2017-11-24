@@ -1,5 +1,7 @@
 Welcome to the twlinux wiki!
 
-Concise guides to Linux and Kali.
+[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](http://unlicense.org/)
+
+These pages provide concise guides for Linux and Kali.
 
 https://jennydaman.github.io/twlinux/about/
