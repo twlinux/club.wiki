@@ -29,7 +29,7 @@ echo $var
 hello
 ```
 
-**Naming convention:** shell, environment variables, and constants should be IN_ALL_CAPS. Temporary variables used in scripts should be in_lower_case. Space with underlines (don't use camelCase).
+**Naming convention:** environment variables and constants should be IN_ALL_CAPS. Temporary variables used in scripts should be in_lower_case. Space with underlines (don't use camelCase).
 
 #### Common environment variables
 
