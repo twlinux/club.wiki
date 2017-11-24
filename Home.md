@@ -1,6 +1,6 @@
 Welcome to the twlinux wiki!
 
-[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](http://unlicense.org/)
+[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org/)
 
 These pages provide concise guides for Linux and Kali.
 
