@@ -11,7 +11,7 @@ sslstrip can fail against [HSTS](https://en.wikipedia.org/wiki/HTTP_Strict_Trans
 Set an inbound rule to forward TCP segments from port 80 (HTTP) to another port (one which sslstrip will listen on).
 
 ```bash
-iptables -t nat -A PREROUTING -p tcp  –destination-port 80 -j REDIRECT –to-port 10000
+iptables -t nat -A PREROUTING -p tcp --destination-port 80 -j REDIRECT -–to-port 10000
 ```
 
 ## 2. Establish a MitM. 
