@@ -55,9 +55,10 @@ rm $(ls | grep "*.docx$") # deletes all *.docx files from the current directory.
 
 # Pipes (I/O redirection) and basic logic
 
-- `command1 > FILE`: the output from `command1` is written to `FILE`.
-- `command1 >> FILE`: the output from `command1` is appended to the end of `FILE`.
-- `command1 < FILE`: the content of `FILE` is used as input for `command1`.
+- `command > FILE`: the output from `command` is written to `FILE`.
+  - `command 2> FILE`: stderr from `command` is written to `FILE`.
+- `command >> FILE`: the output from `command` is appended to the end of `FILE`.
+- `command < FILE`: the content of `FILE` is used as input for `command`.
 - `command1 && command2`: `command2` runs if `command1` succeeds.
 - `command1 || command2`: `command2` runs if `command1` fails.
 - `command1 | command2`: output from `command1` is piped to the input stream of `command2`.
