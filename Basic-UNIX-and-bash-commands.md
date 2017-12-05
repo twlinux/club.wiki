@@ -9,7 +9,7 @@ The basic command syntax looks like this:
 
 # List of common commands
 
-- `echo STRING` outputs the string. 
+- `echo [string]` outputs the string. 
 - `ls [-alh] [dir]` displays the contents of the directory `DIR`.
     - `ls -a` lists all files, including `.` and `..`, as well as hidden files (which filenames begin with `.`).
     - `ls -l` lists files with metadata, such as permissions, owner, size, and date. 
