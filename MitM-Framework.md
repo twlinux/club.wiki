@@ -1,5 +1,3 @@
-# MitM Framework
-
 We're on the forefront of the cyber-security arms-race.
 
 sslstrip+ (sslstrip2) attempts to overcome HSTS. It is ineffective against updated browsers and systems.
