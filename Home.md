@@ -1,6 +1,6 @@
 Welcome to the twlinux wiki!
 
-[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org/)
+[![license](https://img.shields.io/github/license/jennydaman/twlinux.svg)](https://github.com/jennydaman/twlinux/blob/master/UNLICENSE)
 
 These pages provide concise guides for Linux and offensive security (Kali and ParrotSec).
 
