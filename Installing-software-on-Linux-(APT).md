@@ -1,8 +1,9 @@
 This page covers software installation on Debian and Ubuntu based systems.
 
-## Background
-
+<details><summary>Background</summary>
 Like the Apple App Store, pre-compiled binaries are stored in your distro's software repositories ready for you to download and install. These "packages" are stable and secure. A CLI-based tool is used to interact with software repositories. If the package is not found in the official repositories, you may add third party repositories to your package manager, or you can compile the software from source. 
+</details>
+
 
 ### Tips
 
