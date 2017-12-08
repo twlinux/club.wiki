@@ -2,27 +2,15 @@ This guide is a basic walk-through on how to perform an ARP poisoning attack aga
 
 ### Kill Chain
 
-1. Reconnaissance: determine IPv4 addresses
-<details><summary>Techniques</summary>
-
-By the way, this stuff is illegal.
-
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Social_engineering_(security)">Social engineering</a></li>
-<li><a href="https://github.com/jennydaman/twlinux/wiki/nmap">nmap</a>: <code>nmap -sP $network</code> 
-  </ul>
-</li>
-</ul>
-</details>
-<br />
-
+1. Reconnaissance: determine IPv4 addresses ([nmap](https://github.com/jennydaman/twlinux/wiki/nmap))
 2. Attack: **man in the middle (MitM)**
 3. Compromise: [network analysis utility](#step-3-packet-sniffing)
 4. Report: avoid untrusted/unencrypted connections.
 <details><summary>Countermeasures</summary>
 Dynamic ARP inspection (DAI) can detect ARP poisoning on enterprise-grade switches.
-</details>
 
+Users and administrators may also manually monitor changes to the ARP table.
+</details>
 
 ## Step 1. IP forwarding
 
@@ -38,14 +26,14 @@ echo 1 > /proc/sys/net/ipv4/ip_forward
 
 ## Step 2. ARP spoofing
 
-`server.ip` can be either
+`$server.ip` can be either
 
-- the network *gateway*, if the client is attempting to connect to the internet
+- the network *gateway*, if the client is attempting to connect to the Internet
 - an *IP address*, if the server is on the client's LAN.
 
 ```sh
-arpspoof -i eth0 -t client.ip server.ip
-arpspoof -i eth0 -t server.ip client.ip
+arpspoof -i eth0 -t $client.ip $server.ip
+arpspoof -i eth0 -t $server.ip $client.ip
 ```
 
 - `-t` specifies the target. See `man arpspoof`.
@@ -69,7 +57,7 @@ From Wikipedia:
 </details>
 <br>
 
-- [**sslstrip**](https://tools.kali.org/information-gathering/sslstrip): could be used to steal website passwords over TLS connections. Fails against HSTS.
+- [**sslstrip**](https://github.com/jennydaman/twlinux/wiki/sslstrip): could be used to hijack HTTP POST requests.
 - **tcpdump**: low level network logging
 - [**wireshark**](https://github.com/jennydaman/twlinux/wiki/Spying-on-HTTP-using-Wireshark): easy to use cross-platform GUI.
 
@@ -84,8 +72,6 @@ From Wikipedia:
 
 Sources
 
-- https://www.linux.com/learn/beginners-guide-nmap
-- http://www.ciscopress.com/articles/article.asp?p=1181682&seqNum=8
 - https://null-byte.wonderhowto.com/how-to/hack-like-pro-conduct-simple-man-middle-attack-0147291/
 - https://su2.info/doc/arpspoof.php
 - https://en.wikipedia.org/wiki/DSniff
