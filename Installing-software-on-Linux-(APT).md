@@ -1,4 +1,4 @@
-This page covers software installation on Ubuntu based systems.
+This page covers software installation on Debian and Ubuntu based systems.
 
 ## Background
 
