@@ -9,12 +9,7 @@ By the way, this stuff is illegal.
 
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Social_engineering_(security)">Social engineering</a></li>
-<li><a href="https://tools.kali.org/information-gathering/nmap">nmap</a>: <code>nmap -sP $network</code> 
-  <ul>
-  Most often, your target is a class-C network. You should provide a network ID.
-  <li>Scan the entire subnet: <code>$network="192.168.0.0/24"</code> will scan for all online hosts on the range from 192.168.0.0 through 192.168.0.255.</li>
-  <li>Alternatively, narrow your search: <code>$network="192.168.0.1-15"</code> will scan through the specific IP addresses 192.168.0.1 through 192.168.0.15.</li>
-nmap can be used with evasive solutions such as mac address spoofing to avoid intrusion detection systems.
+<li><a href="https://github.com/jennydaman/twlinux/wiki/nmap">nmap</a>: <code>nmap -sP $network</code> 
   </ul>
 </li>
 </ul>
