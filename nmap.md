@@ -1,5 +1,7 @@
 https://tools.kali.org/information-gathering/nmap
 
+https://www.linux.com/learn/beginners-guide-nmap
+
 ## Host discovery
 
 ```bash
