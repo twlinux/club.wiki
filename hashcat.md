@@ -42,7 +42,7 @@ Flag                  |Option                |Parameter setting
 
 Using `input.hash` as an input file, and `/usr/share/metasploit-framework/data/wordlists/unix_passwords.txt` as the dictionary.
 
-###### Helpful links
+#### Helpful links
 
 1. https://www.samsclass.info/123/proj10/p12-hashcat.htm
 
