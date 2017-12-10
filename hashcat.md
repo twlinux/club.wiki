@@ -28,7 +28,7 @@ The [Metasploit frameworks provides a few wordlists](https://github.com/rapid7/m
 To guess what kind of hash you have, try [hash-identifier](https://tools.kali.org/password-attacks/hash-identifier).
 
 ```bash
-hashcat -m 100 -a 0 -w 3 --status --status-timer=1 -o hashcat.out --outfile-format=3 input.hash /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
+hashcat -m 100 -a 0 -w 3 --status --status-timer=1 -o hashcat.out input.hash /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
 ```
 
 Flag                  |Option                |Parameter setting
@@ -39,6 +39,10 @@ Flag                  |Option                |Parameter setting
 `--status`            |display status        |enable automatic update of the status screen
 `--status-timer=10`   |status timer          |update status screen every 10 seconds
 `-o hashcat.out`      |outfile               |write recovered hashes to hashcat-run0.out
-`--outfile-format=3`  |Outfile format        |hash[:salt]:plain
 
 Using `input.hash` as an input file, and `/usr/share/metasploit-framework/data/wordlists/unix_passwords.txt` as the dictionary.
+
+###### Helpful links
+
+1. https://www.samsclass.info/123/proj10/p12-hashcat.htm
+
