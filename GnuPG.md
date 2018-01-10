@@ -1,3 +1,5 @@
+https://twlinux.github.io/2017-10-17-pki/
+
 For more details, see <https://wiki.archlinux.org/index.php/GnuPG>
 
 Install the [gnupg](https://packages.ubuntu.com/artful/gnupg) package.
