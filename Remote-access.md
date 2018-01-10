@@ -38,7 +38,7 @@ Now, we can access the server **securely** through a client terminal.
 
 If connecting to a foreign host for the first time, you must accept the ECDSA key fingerprint by typing `yes`.
 
-SSH has many advanced configuration options.
+SSH has many advanced configuration options. Eg. SSH default port is 22, changing this to something unpredictable is recommended.
 
 https://help.ubuntu.com/community/SSH/OpenSSH/Configuring
 
