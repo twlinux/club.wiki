@@ -7,7 +7,7 @@ The basic command syntax looks like this:
 
 `command --option PARAMETER`
 
-# List of common commands
+# GNU coreutils and shell commands
 
 - `echo [string]` outputs the string. 
 - `ls [-alh] [dir]` displays the contents of the directory `DIR`.
@@ -24,40 +24,15 @@ The basic command syntax looks like this:
     - `cat > FILE` will write the standard input stream out to `FILE`. End this command by pressing CTRL-D.
 - `man COMMAND` shows the manual page for `COMMAND`.
 - `sudo COMMAND` runs `COMMAND` with superuser (root) privileges. 
-
-# GNU coreutils and scripting
-- `alias SHORTCUT=LONG_COMMAND` defines SHORTCUT to automatically execute LONG_COMMAND. 
-- `grep REGEX` filters the input stream based on a [regular expression](https://www.gnu.org/software/findutils/manual/html_node/find_html/grep-regular-expression-syntax.html). 
+- `grep REGEX [file]` filters the input stream or file based on a [regular expression](https://www.gnu.org/software/findutils/manual/html_node/find_html/grep-regular-expression-syntax.html). 
     - `fgrep` or `grep -F` forces literal evaluation of string. 
     - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
 
-### bash shell
-
-- `command1 &` runs `command1` in the background.
-- `jobs` lists the current jobs in the environment. 
-- <kbd>CTRL-Z</kbd> sleeps a command with <samp>SIGSTOP</samp>.
-- `bg [job_id]` sends a job to the background.
-- `fg [job_id]` gives a job foreground control (input stream)
-
-
-# UNIX System administration
+# System administration
 - `nano [file]` opens an easy-to-use text-based text editor.
 - `vim [file]` opens an advanced text-based text editor.
-- `systemctl enable|disable [--now] SERVICE` will configure a daemon to start on boot. 
 - `ln -s TARGET LINKNAME` creates a symbolic link.
 - `sudo -s` enters `$SHELL` as the root user.
 - `sudoedit FILE` edits a file as the root user. (`$SUDO_EDITOR` must be set, recommend `rvim`)
 - `dmesg [-H]` print the kernel ring buffer (debug messages produced by the kernel) 
 - `journalctl -b [-r]` shows systemd log entries from the current boot.
-
-# OH NO
-<kbd>CTRL-C</kbd> usually cancels the foreground command by sending <samp>SIGINT</samp> or a <samp>KeyboardInterrupt</samp>.
-
-If you have zombie processes or frozen applications, simply find them and shut them down through the task manager (gnome-system-monitor). Or, 
-
-- `ps` displays information about the current process (probably the shell) and its child processes (background processes executed by the shell).
-    - `ps -g` displays information about all running groups of commands. 
-- `pidof PROGRAM` reports the `pid` of that program.
-- `kill -kill PID` or `kill -9 PID` sends <samp>SIGKILL</samp> (which cannot be caught or ignored), terminating the process.
-- `killall PROGRAM` ends processes by name. 
-- `top` or `htop` are high-level text-mode task managers. 
