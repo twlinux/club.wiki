@@ -34,21 +34,4 @@ https://help.ubuntu.com/community/Sudoers
 jenni  ALL= /usr/bin/apt
 ```
 
-## Remote system administration
-
-### Telnet
-
-> Telnet is the traditional protocol for making remote console connections over TCP.
-
-The telnet daemon running on a server listens for telnet connections on TCP port 23.
-
-Ubuntu: `sudo apt install telnetd`
-
-> Telnet traffic is easily sniffed for passwords and connections should never be made over any untrusted network [...] For a secure alternative see [SSH](https://wiki.archlinux.org/index.php/Secure_Shell).
-
-https://help.ubuntu.com/community/SSH
-
-*****
-
-[1] Documentation about telnet reproduced from https://wiki.archlinux.org/index.php/telnet under the [GNU FDL 1.3](https://www.gnu.org/licenses/fdl-1.3.txt)
 
