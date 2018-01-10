@@ -10,4 +10,6 @@ Systemd is the default [`init`](http://www.tldp.org/LDP/intro-linux/html/sect_04
 
 `systemctl status UNIT` shows runtime status (active (running), inactive (dead), failed) and log messages of a unit.
 
-`systemctl kill UNIt` forces the service to end.
+`systemctl kill UNIT` forces the service to end.
+
+`systemctl restart UNIT` restarts a unit.
