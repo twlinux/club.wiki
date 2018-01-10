@@ -1,6 +1,6 @@
 `$server` represents the server's hostname, domain name, or IP address.
 
-# Telnet
+# telnet
 
 > Telnet is the traditional protocol for making remote console connections over TCP.
 
