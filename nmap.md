@@ -17,7 +17,7 @@ nmap can be used with evasive solutions such as mac address spoofing to avoid in
 ## Port Scan
 
 ```bash
-nmap -O -F -sS $target.ip
+nmap -O -F -sS $target_ip
 ```
 
 > `-O`: Enable OS detection
@@ -25,13 +25,3 @@ nmap -O -F -sS $target.ip
 > `-F`: Scan 100 most common ports (Fast)
 >
 >`-sS`: TCP SYN scan (requires elevated privileges)
-
-## Miscellaneous
-
-```
---privileged: Assume that the user is fully privileged
-
--oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3, and Grepable format, respectively, to the given filename.
-
---spoof-mac <mac address/prefix/vendor name>: Spoof your MAC address
-```
