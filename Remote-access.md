@@ -1,4 +1,4 @@
-`$server` represents the server's hostname, domain name, or IP address.
+`server` represents the server's hostname, domain name, or IP address.
 
 # telnet
 
@@ -16,7 +16,7 @@ Verify daemon is active
 
 Now, we can access the server through a client terminal.
 
-```telnet $server```
+```telnet server```
 
 > Telnet traffic is easily sniffed for passwords and connections should never be made over any untrusted network.
 
@@ -34,7 +34,7 @@ Verify the daemon is active
 
 Now, we can access the server **securely** through a client terminal.
 
-```ssh user@$server```
+```ssh user@server```
 
 If connecting to a foreign host for the first time, you must accept the ECDSA key fingerprint by typing `yes`.
 
