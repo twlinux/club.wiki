@@ -1,4 +1,4 @@
-https://twlinux.github.io/2017-10-17-pki/
+https://twlinux.github.io//2017-10-17-crypto/
 
 For more details, see <https://wiki.archlinux.org/index.php/GnuPG>
 
