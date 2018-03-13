@@ -55,7 +55,7 @@ A command's output can be considered a string in another command's arguments usi
 rm $(ls | grep "*.docx$") # deletes all *.docx files from the current directory.
 ```
 
-# Pipes (I/O redirection) and basic logic
+# Pipes (I/O redirection) and Basic Logic
 
 - `command > FILE`: the output from `command` is written to `FILE`.
   - `command 2> FILE`: stderr from `command` is written to `FILE`.
@@ -64,3 +64,15 @@ rm $(ls | grep "*.docx$") # deletes all *.docx files from the current directory.
 - `command1 && command2`: `command2` runs if `command1` succeeds.
 - `command1 || command2`: `command2` runs if `command1` fails.
 - `command1 | command2`: output from `command1` is piped to the input stream of `command2`.
+
+# Control Flow
+
+```bash
+if [ $var = "kitty" ]; then
+  echo meow
+fi
+```
+
+- http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
+- http://tldp.org/LDP/abs/html/comparison-ops.html
+- http://tldp.org/LDP/abs/html/loops1.html
