@@ -23,6 +23,7 @@ The basic command syntax looks like this:
     - `cat FILE` prints the content of `FILE`
     - `cat > FILE` will write the standard input stream out to `FILE`. End this command by pressing CTRL-D.
 - `man COMMAND` shows the manual page for `COMMAND`.
+- `whatis COMMAND` shows a brief, one-line description of `COMMAND`.
 - `sudo COMMAND` runs `COMMAND` with superuser (root) privileges. 
 - `grep REGEX [file]` filters the input stream or file based on a [regular expression](https://www.gnu.org/software/findutils/manual/html_node/find_html/grep-regular-expression-syntax.html). 
     - `fgrep` or `grep -F` forces literal evaluation of string. 
