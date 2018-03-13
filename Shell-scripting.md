@@ -40,9 +40,11 @@ You can display all the current environment variables with the command `printenv
 
 #### Special script variables
 
-- `$?` exit status of last command. `0` indicates success, anything else (usually `1`)  is abnormal. 
+- `$?` exit status of last command. `0` indicates success, anything else (usually `1`)  is abnormal.
 - `$0` the invoked command itself.
 - `$1`, `$2`, `$3`... line parameters following the command.
+- `$*` every parameter as a single string, separated by spaces.
+- `$@` array of every parameter
 
 # Syntax
 
