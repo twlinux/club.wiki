@@ -27,7 +27,7 @@ The basic command syntax looks like this:
 - `sudo COMMAND` runs `COMMAND` with superuser (root) privileges. 
 - `grep REGEX [file]` filters the input stream or file based on a [regular expression](https://www.gnu.org/software/findutils/manual/html_node/find_html/grep-regular-expression-syntax.html). 
     - `fgrep` or `grep -F` forces literal evaluation of string. 
-    - I strongly recommend you add `alias grep='grep --color' to your shell's rc file.
+    - I strongly recommend you add `alias grep='grep --color'` to your `~/.bashrc` file.
 
 # System administration
 - `nano [file]` opens an easy-to-use text-based text editor.
