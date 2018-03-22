@@ -17,7 +17,7 @@ The basic command syntax looks like this:
 - `cd DIR` changes the current working directory to `DIR`.
 - `mkdir DIR` creates a new directory.
 - `rmdir DIR` deletes an empty directory. 
-- `rm FILE` deletes a file. (accepts multiple parameters)
+- `rm FILE` deletes a file. (accepts multiple arguments)
 - `touch FILE` creates a blank file called `FILE`.
 - `cat` concatenates the input stream and prints to the output stream.
     - `cat FILE` prints the content of `FILE`
